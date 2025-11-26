@@ -1,4 +1,6 @@
 #!/bin/bash
+# Set Java 17
+export JAVA_HOME=$(/usr/libexec/java_home -v 17)
 
 echo "========================================"
 echo "Starting All Microservices"
